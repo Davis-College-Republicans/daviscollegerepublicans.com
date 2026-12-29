@@ -77,7 +77,7 @@ export const PEOPLE: Person[] = [
   {
     slug: "vijit-dua",
     name: "Vijit Dua",
-    photoSrc: "/team/vijit-dua.webp",
+    photoSrc: "/team/vijit-dua-2.webp",
     emails: ["vijdua@ucdavis.edu"],
     discordHandle: "vijitdua",
     discordUserId: "933604018951974924",
@@ -86,9 +86,11 @@ export const PEOPLE: Person[] = [
     twitter: "https://x.com/vijitdua",
     url: "https://vijitdua.com/links",
     bio: `
-    I’m Vijit Dua, a 4th year CS major at UC Davis, international student, coding nerd, music producer, and DCR’s Tech Officer 🤖. I’m a moderate at heart. I used to lean liberal as a freshman, but being called a Nazi for mild disagreements with my own side (I’m Indian, not an Aryan German, not sure how the math works 🤔) and watching people celebrate Charlie Kirk’s death pushed me away from the left to the center. Not that it matters since I'm an international student, but today I lean right on policy, since from my perspective Republicans currently seem more focused on enforcing the law than on identity politics, but that can change and I judge issues case by case. After I wrote an [essay on UC Davis polarization](https://vijitdua.com/blog/WBTZE6mR), DCR was the one group that heard me out, and I love it here.
+    Hi, I'm Vijit! I'm a senior-year international student at UC Davis, coding nerd, music producer, and DCR's Tech Officer. I used to lean left as a freshman, but being called a Nazi for mild disagreements with my own side (I'm Indian, not an Aryan German, not sure how the math works 🤔) and watching people celebrate Charlie Kirk's death simply due to disagreements pushed me away from the left.
 
-    Outside the club I bike, run, make music, and code like a nerd. Got ideas for our tech or website? Reach out!
+    I'm now a moderate. My policy views are mixed, swing often, and aren't always right-leaning (not that it matters, since I can't vote), but community-wise, I'm definitely on the right. Right-leaning students at Davis will disagree with me and still stick around. Relative to that, pleasing the left here without being called a Nazi is like a full-time job, and I already have a degree to finish. After I wrote an [essay on UC Davis polarization](https://vijitdua.com/blog/WBTZE6mR), students from DCR invited me, and I love it here.
+
+    Outside the club I bike, gym, make music, and code stuff for my job or for fun on the side @ [vijit.app](https://vijit.app/). Got ideas for our club or website? Reach out!
     `.trim(),
   },
 ];
@@ -102,7 +104,7 @@ export const TENURES: Tenure[] = [
   { personSlug: "vijit-dua", role: "Tech Officer", start: RECORD_START, end: null },
 ];
 
-export const LEADERSHIP_LAST_UPDATED = "October 22, 2026";
+export const LEADERSHIP_LAST_UPDATED = "December 29, 2026";
 
 /* ----------------------------------------------------------------------- */
 /* Derived — don't edit below for content changes.                          */
