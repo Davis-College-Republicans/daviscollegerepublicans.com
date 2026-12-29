@@ -4,7 +4,6 @@ import {
     CCR_NAME,
     CCR_URL,
     DISCORD_JOIN_WEBHOOK_URL,
-    MEETINGS_LAST_UPDATED,
     MEETINGS_SUMMARY,
     SITE_NAME,
     pageMeta,
@@ -132,8 +131,7 @@ export default function Home(): React.ReactNode {
                 <h2>Meetings</h2>
                 <p className="home-meetings-when">{MEETINGS_SUMMARY}</p>
                 <p className="home-meetings-note">
-                    Last updated {MEETINGS_LAST_UPDATED}. <br />
-                    Join our{" "}<Link to="/discord">Discord</Link> for the latest updates.
+                    Join our <Link to="/discord">Discord</Link> for the current schedule.
                 </p>
             </section>
 
